@@ -19,7 +19,7 @@ If the only source is the demo database (Jaffle Shop, a fictional café chain), 
 - How did monthly revenue grow this year?
 - What are the best-selling items?
 
-Offer to answer one of them.
+Offer to answer one of them, or explain how to connect the user's own data (see below).
 
 ## 3. The user's own data
 
@@ -28,4 +28,6 @@ Use `search` to read some memories, and `inspect` a few models. Decide if the se
 - **Set up:** say in a few words what data is available. Ask what the user wants to do: ask a question, give context to improve the semantic layer, or set up an automation.
 - **Not set up, or empty:** use the `semantic-layer-bootstrap` skill to set it up.
 
-To connect a new data source, the user contacts the Motley team at support@motley.ai.
+## Connect a data source
+
+The user connects data sources in the Motley app at https://app.motley.ai: during signup, or later in **Semantic Layer → Data Sources**. You cannot connect a source through the tools. Once the user has connected one, check it with `list_resources(what="datasources")` and set up its semantic layer with the `semantic-layer-bootstrap` skill.
