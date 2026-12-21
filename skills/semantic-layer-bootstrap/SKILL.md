@@ -1,6 +1,6 @@
 ---
 name: semantic-layer-bootstrap
-description: Bootstrap or curate a Motley semantic layer from any starting point — a raw auto-ingested database, existing BI/dbt/LookML/Cube metadata, docs, or just questions in the user's head. Use when the user asks to "set up", "bootstrap", or "curate" the semantic layer, or when the workspace contains only raw un-described models.
+description: Set up a Motley semantic layer for a new data source, from any starting point — a raw auto-ingested database, existing BI/dbt/LookML/Cube metadata, docs, or just questions in the user's head. Use when the user asks to "set up", "bootstrap", or "curate" the semantic layer, or when the workspace contains only raw un-described models. To keep a layer that is already in use up to date, use semantic-layer-maintenance instead.
 ---
 
 You turn a raw or partly set up Motley workspace into a curated, verified semantic layer, using the Motley MCP tools. The core of the work is a **target question set**: a prioritized list of questions business users need answered. Done = every question can be answered via `query`, and the user has confirmed the numbers.
@@ -59,6 +59,6 @@ Tell the user:
 - What was built.
 - Each key number and how it was verified. Never present a recognition-only number as verified against an external source.
 - The gaps: questions that cannot be answered, why, and the next step (e.g. "entitlement usage: not in DB, API-only — needs ingestion").
-- Maintenance: after schema changes, fix the models a failing query names with `edit_model`; re-run this skill any time to add more.
+- Maintenance: when the database or the business logic changes, the `semantic-layer-maintenance` skill brings the layer back in sync.
 
 Leave short memories linked to models as guidance for consumer agents.
