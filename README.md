@@ -24,6 +24,7 @@ Motley gives Claude a shared set of metric definitions, dimensions, and table re
 |-------|--------------|
 | `get-started` | Check which data is available, see what you can ask, and set up the semantic layer if needed. |
 | `semantic-layer-bootstrap` | Set up, curate, and verify the semantic layer for your data source. |
+| `semantic-layer-maintenance` | Keep the semantic layer in sync as your database and business logic change. |
 
 New to Motley? Start with `get-started`. On a fresh data source, run `semantic-layer-bootstrap` first.
 
